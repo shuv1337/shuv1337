@@ -1,0 +1,81 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">shuv1337 operator dashboard banner</title>
+  <desc id="desc">Dark operator style banner highlighting agent systems, mobile work, platforms, and infrastructure contributions.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#071329"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="44" y1="38" x2="1236" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="760" y1="110" x2="1190" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A8A" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#14532D" stop-opacity="0.8"/>
+    </linearGradient>
+    <filter id="glow" x="0" y="0" width="1280" height="420" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#1E293B" stroke-opacity="0.45" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="420" rx="30" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="30" fill="url(#grid)"/>
+
+  <g opacity="0.2" filter="url(#glow)">
+    <circle cx="245" cy="138" r="110" fill="#2563EB"/>
+    <circle cx="1130" cy="320" r="96" fill="#22C55E"/>
+  </g>
+
+  <rect x="44" y="36" width="1192" height="348" rx="24" fill="#030A16" stroke="#1E293B" stroke-width="2"/>
+  <rect x="44" y="36" width="1192" height="6" rx="3" fill="url(#accent)"/>
+
+  <circle cx="74" cy="68" r="6" fill="#FB7185"/>
+  <circle cx="94" cy="68" r="6" fill="#F59E0B"/>
+  <circle cx="114" cy="68" r="6" fill="#22C55E"/>
+
+  <text x="78" y="110" fill="#93C5FD" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="16" letter-spacing="2">PROFILE // OPERATOR DASHBOARD</text>
+  <text x="78" y="184" fill="#F8FAFC" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="62" font-weight="700">shuv1337</text>
+  <text x="78" y="224" fill="#CBD5E1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22">contribution-first builder for shipped systems</text>
+  <text x="78" y="270" fill="#94A3B8" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="18">AI runtimes  •  multi-agent orchestration  •  mobile/native surfaces  •  infra automation</text>
+
+  <rect x="78" y="302" width="170" height="34" rx="17" fill="#0B1220" stroke="#1D4ED8"/>
+  <text x="101" y="324" fill="#BFDBFE" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="14">ship &gt; pose</text>
+
+  <rect x="260" y="302" width="206" height="34" rx="17" fill="#0B1220" stroke="#166534"/>
+  <text x="283" y="324" fill="#BBF7D0" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="14">contrib &gt; cosmetics</text>
+
+  <path d="M78 356H690" stroke="#1E293B" stroke-width="2"/>
+  <text x="78" y="384" fill="#64748B" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="14">signal lanes: agent systems / mobile-native / product platforms / infra-backend</text>
+
+  <rect x="726" y="96" width="466" height="250" rx="22" fill="#040C18" stroke="url(#panelStroke)" stroke-width="2"/>
+  <text x="754" y="130" fill="#E2E8F0" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="18">build lanes</text>
+
+  <rect x="754" y="150" width="192" height="74" rx="16" fill="#08111F" stroke="#1D4ED8"/>
+  <text x="772" y="177" fill="#93C5FD" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="14">AI / AGENTS</text>
+  <text x="772" y="202" fill="#E2E8F0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">shuvlr / openclawssy</text>
+  <text x="772" y="221" fill="#94A3B8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">orchestration, memory, policy</text>
+
+  <rect x="968" y="150" width="196" height="74" rx="16" fill="#08111F" stroke="#22C55E"/>
+  <text x="986" y="177" fill="#BBF7D0" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="14">MOBILE</text>
+  <text x="986" y="202" fill="#E2E8F0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">shitter</text>
+  <text x="986" y="221" fill="#94A3B8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Swift / Kotlin / Rust bridge</text>
+
+  <rect x="754" y="242" width="192" height="74" rx="16" fill="#08111F" stroke="#0EA5E9"/>
+  <text x="772" y="269" fill="#93C5FD" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="14">PLATFORMS</text>
+  <text x="772" y="294" fill="#E2E8F0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">ops dashboards / trip tools</text>
+  <text x="772" y="313" fill="#94A3B8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">auth, maps, workflows, integrations</text>
+
+  <rect x="968" y="242" width="196" height="74" rx="16" fill="#08111F" stroke="#10B981"/>
+  <text x="986" y="269" fill="#BBF7D0" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="14">INFRA</text>
+  <text x="986" y="294" fill="#E2E8F0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15">data / deploy / backend glue</text>
+  <text x="986" y="313" fill="#94A3B8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">automation, services, observability</text>
+
+  <path d="M754 336H1164" stroke="#1E293B" stroke-width="2"/>
+  <text x="754" y="362" fill="#64748B" font-family="SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="13">dark operator aesthetic / contribution-heavy / code-forward profile surface</text>
+</svg>
