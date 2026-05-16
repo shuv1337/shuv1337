@@ -5,84 +5,58 @@
 <p align="center">
   <img src="https://img.shields.io/github/followers/shuv1337?style=for-the-badge&label=operators&labelColor=020617&color=2563eb" alt="GitHub followers" />
   <img src="https://komarev.com/ghpvc/?username=shuv1337&style=for-the-badge&label=profile%20ops&labelColor=020617&color=16a34a" alt="Profile views" />
-  <img src="https://img.shields.io/badge/focus-contributions%20over%20clout-0f172a?style=for-the-badge&logo=github&logoColor=93c5fd&labelColor=020617&color=0f172a" alt="Focus: contributions over clout" />
+  <img src="https://img.shields.io/badge/focus-shipped%20operator%20systems-0f172a?style=for-the-badge&logo=github&logoColor=93c5fd&labelColor=020617&color=0f172a" alt="Focus: shipped operator systems" />
 </p>
 
-## // build profile
+## Build Profile
 
-I build software that has to **ship, stay operable, and hold up under real use**.
+I build AI and operations software that has to ship, stay debuggable, and hold
+up under real use: agent runtimes, workflow tools, local-first developer
+systems, dashboards, and product surfaces around real business operations.
 
-- **AI / agent systems** — orchestration, memory-aware workflows, runtime control, operator tooling
-- **Product platforms** — full-stack apps for real business workflows, not just demos
-- **Mobile + native** — iOS / Android surfaces with Rust bridge work where it actually helps
-- **Infra + automation** — deployments, service glue, backend/data workflows, observability-minded tooling
+## Latitudes Platform
 
-> **Recent local build footprint:** 1.1k+ authored commits across 39 active repos in my current workspace, spanning TypeScript, Go, Swift, Kotlin, Rust, Python, and Bash.
+| Project | Description | Tags |
+|---|---|---|
+| <a href="https://github.com/shuv1337/ltc-knowledge"><img src="./assets/showcase/ltc-knowledge.png" width="220" alt="Meridian thumbnail"><br><strong>Meridian</strong></a> | Knowledge and demo surface for Latitudes content search, chat, and structured customer-facing workflows. | `TypeScript` `Knowledge` `Search` `Chat` |
+| <a href="https://github.com/Latitudes-Dev/latitudes-gateway"><img src="./assets/showcase/latitudes-gateway.png" width="220" alt="Latitudes Gateway thumbnail"><br><strong>Latitudes Gateway</strong></a> | Governance gateway for approval, policy, audit, MCP access, and execution boundaries. | `TypeScript` `Governance` `MCP` `Policy` |
+| <a href="https://github.com/Latitudes-Dev/ltc-tools"><img src="./assets/showcase/ltc-tools.png" width="220" alt="Latitudes Tools thumbnail"><br><strong>Latitudes Tools</strong></a> | Operational dashboard for internal tools, health checks, workflows, and client support utilities. | `Bun` `React` `Ops` `Dashboard` |
+| <a href="https://github.com/Latitudes-Dev/ltc-trips-v2"><img src="./assets/showcase/ltc-trips-v2.png" width="220" alt="Latitudes Go thumbnail"><br><strong>Latitudes Go</strong></a> | Trip planning and logistics app with maps, itinerary flows, and deployment preflight documentation. | `Next.js` `Maps` `Travel` `Product` |
 
-## // contribution lanes
+## Developer Tools
 
-| Lane | Highlighted work | What I contributed |
-| --- | --- | --- |
-| **Agent orchestration** | [shuvlr](https://github.com/shuv1337/shuvlr) | Local-first multi-agent platform with manager/worker orchestration, memory, a real-time dashboard, and artifact-driven workflows |
-| **Security-first runtimes** | [openclawssy](https://github.com/shuv1337/openclawssy) | Go-based agent runtime with policy gates, auditable runs, secrets handling, and multi-channel execution |
-| **Mobile / native AI clients** | [shitter](https://github.com/shuv1337/shitter) | Native iOS + Android Codex client work across Swift, Kotlin, and Rust bridge layers |
-| **Reusable agent workflows** | [shuvbot-skills](https://github.com/shuv1337/shuvbot-skills) | Git-backed skill registry for repeatable agent behavior, tool routing, and automation workflows |
-| **Internal shipping systems** | ops platforms, planning apps, data + deployment tooling | Built and iterated on business operations dashboards, trip planning/product flows, integrations, backend services, and deployment glue |
+| Project | Description | Tags |
+|---|---|---|
+| <a href="https://github.com/shuv1337/hermes-dashboard"><img src="./assets/showcase/hermes-dashboard.png" width="220" alt="Hermes Dashboard thumbnail"><br><strong>Hermes Dashboard</strong></a> | Browser dashboard for sessions, memory, knowledge graph, Honcho, skills, cron, wiki, and chat. | `React` `Agents` `Dashboard` `Memory` |
+| <a href="https://github.com/shuv1337/shuvgeist"><img src="./assets/showcase/shuvgeist.png" width="220" alt="shuvgeist thumbnail"><br><strong>shuvgeist</strong></a> | Browser automation bridge with extension control, CLI workflows, screenshots, and page inspection. | `TypeScript` `Browser` `Automation` `CLI` |
+| <a href="https://github.com/shuv1337/shuvcrawl"><img src="./assets/showcase/shuvcrawl.png" width="220" alt="shuvcrawl thumbnail"><br><strong>shuvcrawl</strong></a> | Self-hosted scraping toolkit with Patchright, BPC, CLI/API access, crawl jobs, and artifact capture. | `Bun` `Scraping` `API` `Docker` |
+| <a href="https://github.com/shuv1337/shuvscode"><img src="./assets/showcase/shuvscode.png" width="220" alt="shuvscode thumbnail"><br><strong>shuvscode</strong></a> | Branded VSCodium build with bundled project tooling, desktop packaging, and custom launch surface. | `Electron` `VS Code` `Desktop` `Build` |
+| <a href="https://github.com/shuv1337/shuvoice"><img src="./assets/showcase/shuvoice.png" width="220" alt="ShuVoice thumbnail"><br><strong>ShuVoice</strong></a> | Push-to-talk STT/TTS overlay for Hyprland with Sherpa, NeMo, Moonshine, and Waybar integration. | `Python` `Wayland` `Speech` `TTS` |
+| <a href="https://github.com/shuv1337/shuvascii"><img src="./assets/showcase/shuvascii.png" width="220" alt="Shuvascii thumbnail"><br><strong>Shuvascii</strong></a> | Visual ASCII diagram tool for fast sketching, import/export, and lightweight diagram editing. | `Tauri` `React` `Diagrams` `Desktop` |
+| <a href="https://github.com/shuv1337/sess"><img src="./assets/showcase/sess.png" width="220" alt="sess thumbnail"><br><strong>sess</strong></a> | Local-first coding-agent session search across Claude Code, Codex, OpenCode, and Pi Agent logs. | `Rust` `TUI` `Search` `Agents` |
+| <a href="https://github.com/shuv1337/llm-rust"><img src="./assets/showcase/llm-rust.png" width="220" alt="llm-rust thumbnail"><br><strong>llm-rust</strong></a> | Rust rewrite of the `llm` CLI with providers, logs, embeddings, templates, and plugin registries. | `Rust` `CLI` `LLM` `Plugins` |
+| <a href="https://github.com/shuv1337/tuidoscope"><img src="./assets/showcase/tuidoscope.png" width="220" alt="Tuidoscope thumbnail"><br><strong>Tuidoscope</strong></a> | Terminal UI theming and palette exploration surface with shell, btop, and editor previews. | `TUI` `Themes` `Terminal` `Design` |
+| <a href="https://github.com/shuv1337/lazyadmin"><img src="./assets/showcase/lazyadmin.png" width="220" alt="lazyadmin thumbnail"><br><strong>lazyadmin</strong></a> | Local workload observer for ports, services, containers, health, and read-only Web UI snapshots. | `Rust` `TUI` `Ops` `Web UI` |
+| <a href="https://github.com/shuv1337/openralph"><img src="./assets/showcase/openralph.png" width="220" alt="OpenRalph thumbnail"><br><strong>OpenRalph</strong></a> | Terminal agent workflow runner for PRD/task execution and visible agent activity. | `TUI` `Agents` `Workflow` `CLI` |
+| <a href="https://github.com/shuv1337/shuvlr"><img src="./assets/showcase/shuvlr.png" width="220" alt="shuvlr thumbnail"><br><strong>shuvlr</strong></a> | Multi-agent orchestration platform with manager/worker flows, dashboards, artifacts, and memory. | `TypeScript` `Agents` `Orchestration` `Memory` |
 
-## // selected code surface
+## Experiments
 
-```text
-public build surfaces
-├─ shuvlr           → multi-agent orchestration platform
-├─ openclawssy      → secure AI runtime in Go
-├─ shitter          → native mobile client for Codex
-└─ shuvbot-skills   → skill registry / automation workflow catalog
+| Project | Description | Tags |
+|---|---|---|
+| <a href="https://github.com/shuv1337/shuvagent"><img src="./assets/showcase/shuvagent.png" width="220" alt="shuvagent thumbnail"><br><strong>shuvagent</strong></a> | Linux/Hyprland voice agent experiments with local command control and architecture documentation. | `Python` `Voice` `Hyprland` `Agents` |
+| <a href="https://github.com/shuv1337/kieran-imagination"><img src="./assets/showcase/kieran-imagination.png" width="220" alt="Kieran's Imagination thumbnail"><br><strong>Kieran's Imagination</strong></a> | Cloudflare/Gemini coloring-page generator built around a simple, kid-friendly creative flow. | `Cloudflare` `Gemini` `Images` `Web` |
+| <a href="https://github.com/shuv1337/oc-web"><img src="./assets/showcase/oc-web.png" width="220" alt="OC Web thumbnail"><br><strong>OC Web</strong></a> | Archived browser interface for OpenCode sessions with mobile-first PWA and live timeline views. | `TanStack` `React` `Bun` `OpenCode` |
 
-shipping impact beyond public repos
-├─ ops dashboards   → ticketing, monitoring, deployments, utilities
-├─ product work     → planning flows, maps, auth, imports, cost modeling
-└─ infra / backend  → GRIB/data workflows, service automation, deployment glue
-```
+## Current Focus
 
-## // featured repos
-
-<p align="center">
-  <a href="https://github.com/shuv1337/shuvlr">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shuv1337&repo=shuvlr&theme=transparent&hide_border=true&title_color=60a5fa&text_color=cbd5e1&icon_color=22c55e&bg_color=00000000&cache_seconds=86400" alt="shuvlr repo card" />
-  </a>
-  <a href="https://github.com/shuv1337/openclawssy">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shuv1337&repo=openclawssy&theme=transparent&hide_border=true&title_color=60a5fa&text_color=cbd5e1&icon_color=22c55e&bg_color=00000000&cache_seconds=86400" alt="openclawssy repo card" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/shuv1337/shitter">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shuv1337&repo=shitter&theme=transparent&hide_border=true&title_color=60a5fa&text_color=cbd5e1&icon_color=22c55e&bg_color=00000000&cache_seconds=86400" alt="shitter repo card" />
-  </a>
-  <a href="https://github.com/shuv1337/shuvbot-skills">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shuv1337&repo=shuvbot-skills&theme=transparent&hide_border=true&title_color=60a5fa&text_color=cbd5e1&icon_color=22c55e&bg_color=00000000&cache_seconds=86400" alt="shuvbot-skills repo card" />
-  </a>
-</p>
-
-## // live telemetry
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shuv1337&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent&title_color=60a5fa&text_color=cbd5e1&icon_color=22c55e&bg_color=00000000&rank_icon=github&cache_seconds=86400" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shuv1337&layout=compact&langs_count=8&hide=markdown,html,css&hide_border=true&theme=transparent&title_color=60a5fa&text_color=cbd5e1&icon_color=22c55e&bg_color=00000000&cache_seconds=86400" height="170" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shuv1337&bg_color=020617&color=60a5fa&line=22c55e&point=e2e8f0&area=true&hide_border=true" alt="Contribution activity graph" />
-</p>
-
-## // current focus
-
-- building agent tooling that favors **control, auditability, and useful runtime behavior**
-- shipping interfaces that connect **real operator workflows** to strong backend foundations
-- pushing on **mobile + native AI surfaces** instead of stopping at browser-only demos
-- keeping internal systems sharp enough to be genuinely useful day-to-day
+- agent tooling with explicit control, auditability, and useful runtime behavior
+- interfaces that connect operator workflows to durable backend foundations
+- native and mobile AI surfaces beyond browser-only demos
+- repo-backed documentation with real validation evidence
 
 ---
 
 <p align="center">
-  <sub>Built to show shipped work, not just profile cosmetics.</sub>
+  <sub>Built to show shipped systems, not profile cosmetics.</sub>
 </p>
